@@ -1,0 +1,8 @@
+beautifulsoup4
+dash
+folium
+ipykernel
+matplotlib
+pandas
+plotly
+scikit-learn
